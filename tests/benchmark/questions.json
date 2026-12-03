@@ -1,0 +1,535 @@
+[
+  {
+    "id": 1,
+    "category": "installation",
+    "question": "How do I install and register ESB using the New UI?",
+    "expected_titles": [
+      "How to Prepare to install ESB New UI"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 2,
+    "category": "installation",
+    "question": "How do I prepare my PC before installing ESB-TKR using the Original UI?",
+    "expected_titles": [
+      "Part 1: How to Prepare to install ESB-TKR"
+    ],
+    "expected_version": "original"
+  },
+  {
+    "id": 3,
+    "category": "installation",
+    "question": "Where can I download the ESB-TKR application?",
+    "expected_titles": [
+      "ESB-TKR Download"
+    ],
+    "expected_version": "original"
+  },
+  {
+    "id": 4,
+    "category": "installation",
+    "question": "How do I update ESB to the latest version?",
+    "expected_titles": [
+      "How to Update"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 5,
+    "category": "installation",
+    "question": "What should I do after installing ESB for the first time?",
+    "expected_titles": [
+      "Onboarding Check-List",
+      "How to Prepare to install ESB New UI"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 6,
+    "category": "installation",
+    "question": "How do I switch the application back to the Classic theme?",
+    "expected_titles": [
+      "Switching to Classic Theme"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 7,
+    "category": "installation",
+    "question": "How do I uninstall RAV Antivirus?",
+    "expected_titles": [
+      "Uninstall RAV Antivirus"
+    ],
+    "expected_version": "original"
+  },
+  {
+    "id": 8,
+    "category": "emulator_setup",
+    "question": "How do I configure display resolution and ADB in BlueStacks 5?",
+    "expected_titles": [
+      "Bluestacks 5 Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 9,
+    "category": "emulator_setup",
+    "question": "How do I configure LD Player for use with ESB?",
+    "expected_titles": [
+      "LD Player Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 10,
+    "category": "emulator_setup",
+    "question": "How do I configure LD Player 4 for ESB?",
+    "expected_titles": [
+      "LD Player 4 Guide"
+    ],
+    "expected_version": "original"
+  },
+  {
+    "id": 11,
+    "category": "emulator_setup",
+    "question": "How do I configure MEmu and connect it to ESB?",
+    "expected_titles": [
+      "MEmu Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 12,
+    "category": "emulator_setup",
+    "question": "How do I find the ADB ports for multiple MEmu instances?",
+    "expected_titles": [
+      "MEmu Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 13,
+    "category": "emulator_setup",
+    "question": "How do I configure MuMu Player for ESB?",
+    "expected_titles": [
+      "MuMu Player Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 14,
+    "category": "emulator_setup",
+    "question": "How do I configure NOX Player for ESB?",
+    "expected_titles": [
+      "NOX Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 15,
+    "category": "emulator_setup",
+    "question": "How do I create multiple fresh emulator instances instead of cloning an existing one?",
+    "expected_titles": [
+      "How to Make Multiple Instances"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 16,
+    "category": "adb_connectivity",
+    "question": "How do I identify the ADB port in LD Player?",
+    "expected_titles": [
+      "LD Player Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 17,
+    "category": "adb_connectivity",
+    "question": "How do I connect ESB to BlueStacks using ADB?",
+    "expected_titles": [
+      "Bluestacks 5 Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 18,
+    "category": "adb_connectivity",
+    "question": "How can I find the connection IP used by ESB and my emulator?",
+    "expected_titles": [
+      "The Connection IP Guide"
+    ],
+    "expected_version": "original"
+  },
+  {
+    "id": 19,
+    "category": "adb_connectivity",
+    "question": "How do I configure Webshare proxies in ESB using the New UI?",
+    "expected_titles": [
+      "Proxy Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 20,
+    "category": "adb_connectivity",
+    "question": "How do I configure Webshare proxies in ESB using the Original UI?",
+    "expected_titles": [
+      "Proxy Guide"
+    ],
+    "expected_version": "original"
+  },
+  {
+    "id": 21,
+    "category": "automation_modes",
+    "question": "How do I configure Auto Setter presets for different troop strengths?",
+    "expected_titles": [
+      "Auto Setter Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 22,
+    "category": "automation_modes",
+    "question": "How do I configure Farming mode?",
+    "expected_titles": [
+      "Farming Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 23,
+    "category": "automation_modes",
+    "question": "How do I configure General Cultivation?",
+    "expected_titles": [
+      "General Cultivation Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 24,
+    "category": "automation_modes",
+    "question": "How do I use the Boss Finder?",
+    "expected_titles": [
+      "Boss Finder Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 25,
+    "category": "automation_modes",
+    "question": "How do I configure Monster Killer to hunt monsters?",
+    "expected_titles": [
+      "Monster Killer Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 26,
+    "category": "automation_modes",
+    "question": "How do I configure Join Rallies?",
+    "expected_titles": [
+      "Join Rallies Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 27,
+    "category": "automation_modes",
+    "question": "How do I configure the Mail Sender?",
+    "expected_titles": [
+      "Mail Sender Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 28,
+    "category": "automation_modes",
+    "question": "How do I configure Resource Transport?",
+    "expected_titles": [
+      "Resource Transport Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 29,
+    "category": "automation_modes",
+    "question": "How do I configure Patrol mode?",
+    "expected_titles": [
+      "Patrol Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 30,
+    "category": "automation_modes",
+    "question": "How do I configure the Glory Market mode?",
+    "expected_titles": [
+      "Glory Market Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 31,
+    "category": "automation_modes",
+    "question": "How do I schedule main jobs and activities using the New UI Calendar?",
+    "expected_titles": [
+      "Calendar Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 32,
+    "category": "automation_modes",
+    "question": "What does the Scheduler tab show, including march status and activity history?",
+    "expected_titles": [
+      "Scheduler Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 33,
+    "category": "profiles",
+    "question": "How do I save and reload tab profiles in the New UI?",
+    "expected_titles": [
+      "Tab Profile Management"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 34,
+    "category": "profiles",
+    "question": "How do I save and reload tab profiles in the Original UI?",
+    "expected_titles": [
+      "Admin Tab Settings"
+    ],
+    "expected_version": "original"
+  },
+  {
+    "id": 35,
+    "category": "profiles",
+    "question": "How do I migrate profiles after changing to the New UI?",
+    "expected_titles": [
+      "How to Migrate Profiles"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 36,
+    "category": "profiles",
+    "question": "How do I configure individual profile settings in the New UI?",
+    "expected_titles": [
+      "Profile Settings"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 37,
+    "category": "collective",
+    "question": "How does the Collective Farm Queue work?",
+    "expected_titles": [
+      "Collective Guide for Farming"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 38,
+    "category": "collective",
+    "question": "How do I share and manage Collective farming keys?",
+    "expected_titles": [
+      "Collective Guide for Farming"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 39,
+    "category": "collective",
+    "question": "How do I configure the Collective for boss hunting?",
+    "expected_titles": [
+      "Collective Guide for Bosses"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 40,
+    "category": "remote_dashboard",
+    "question": "How do I log in to the Remote Dashboard?",
+    "expected_titles": [
+      "How to Log in"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 41,
+    "category": "command_line",
+    "question": "What arguments and error codes does the Emulator Automation CLI support?",
+    "expected_titles": [
+      "Emulator Automation CLI User Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 42,
+    "category": "command_line",
+    "question": "How do I launch ESB in headless mode using the CLI?",
+    "expected_titles": [
+      "Emulator Automation CLI User Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 43,
+    "category": "command_line",
+    "question": "How do I list emulator devices and profiles using the CLI?",
+    "expected_titles": [
+      "Emulator Automation CLI User Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 44,
+    "category": "command_line",
+    "question": "How do I run ESB from the command line in the Original UI?",
+    "expected_titles": [
+      "How to run ESB from Command Line"
+    ],
+    "expected_version": "original"
+  },
+  {
+    "id": 45,
+    "category": "remote_dashboard",
+    "question": "How do I use the Remote Dashboard?",
+    "expected_titles": [
+      "How to Use"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 46,
+    "category": "remote_dashboard",
+    "question": "How do I log in and access the Remote Dashboard?",
+    "expected_titles": [
+      "How to Log in"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 47,
+    "category": "payments",
+    "question": "How do I pay for my ESB subscription?",
+    "expected_titles": [
+      "How to Pay"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 48,
+    "category": "troubleshooting",
+    "question": "I cannot switch or link my game accounts. What should I check?",
+    "expected_titles": [
+      "Issue Switching or Linking Accounts"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 49,
+    "category": "troubleshooting",
+    "question": "How do I stop Google Play Store from automatically updating the game?",
+    "expected_titles": [
+      "Disable Play Store Auto-update"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 50,
+    "category": "troubleshooting",
+    "question": "How do I revert the game to an earlier version using the New UI?",
+    "expected_titles": [
+      "REVERT Game Version"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 51,
+    "category": "troubleshooting",
+    "question": "MEmu instances are stuck at 59% after an upgrade. Restarting Windows did not help.",
+    "expected_titles": [
+      "Resolving Emulator and ESB Issues"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 52,
+    "category": "troubleshooting",
+    "question": "What should I check if MEmu or BlueStacks is not opening or keeps crashing?",
+    "expected_titles": [
+      "Memu & Bluestacks Issues"
+    ],
+    "expected_version": "original"
+  },
+  {
+    "id": 53,
+    "category": "troubleshooting",
+    "question": "MEmu stopped opening after an Evony game update. What does the troubleshooting guide recommend?",
+    "expected_titles": [
+      "Memu & Bluestacks Issues"
+    ],
+    "expected_version": "original"
+  },
+  {
+    "id": 54,
+    "category": "unsupported",
+    "question": "How do I configure OBS Studio scenes and streaming overlays?",
+    "expected_titles": [],
+    "expected_none": true
+  },
+  {
+    "id": 55,
+    "category": "unsupported",
+    "question": "Can I install and run ESB natively on macOS?",
+    "expected_titles": [],
+    "expected_none": true
+  },
+  {
+    "id": 56,
+    "category": "unsupported",
+    "question": "Does ESB support automating games on iPhones and iPads?",
+    "expected_titles": [],
+    "expected_none": true
+  },
+  {
+    "id": 57,
+    "category": "unsupported",
+    "question": "How do I change BIOS virtualization settings on my Windows PC?",
+    "expected_titles": [],
+    "expected_none": true
+  },
+  {
+    "id": 58,
+    "category": "multi_turn",
+    "question": "Previous question: My MEmu instances are stuck at 59% after an upgrade. Follow-up: It happens to every instance. What should I check next?",
+    "expected_titles": [
+      "Resolving Emulator and ESB Issues"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 59,
+    "category": "multi_turn",
+    "question": "Previous question: How do I find the ADB ports for multiple MEmu instances? Follow-up: What is the port sequence for the next instances?",
+    "expected_titles": [
+      "MEmu Guide"
+    ],
+    "expected_version": "new-ui"
+  },
+  {
+    "id": 60,
+    "category": "multi_turn",
+    "question": "Previous question: How do I save and reload tab profiles in the New UI? Follow-up: How do I make that profile load automatically when ESB starts?",
+    "expected_titles": [
+      "Tab Profile Management"
+    ],
+    "expected_version": "new-ui"
+  }
+]
